@@ -1,0 +1,6 @@
+fastapi[all]
+uvicorn
+sqlalchemy
+python-jose[cryptography]
+bcrypt==4.3.0
+passlib[bcrypt]
